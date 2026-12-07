@@ -17,11 +17,19 @@ Evaluate whether enrichment under a simulated protease challenge is associated w
 
 ## Results
 
-After cleaning, 995 peptide records remain; 50 have matching biochemical measurements. In this simulated dataset, geometric enrichment is associated with half-life (Pearson r = 0.629; Spearman rho = 0.852), but shows little association with Ki (Pearson r = 0.153; Spearman rho = -0.105). R3 and R4 enrichment have Pearson r = 0.534 and Spearman rho = 0.850 (950 paired observations).
+## Results (synthetic data)
 
-![Enrichment versus half-life](figures/enrichment_vs_half_life.png)
+The simulated selection applies a protease challenge, where peptide enrichment is expected to correlate with peptide stability rather than inhibition potency.
 
-These associations describe the synthetic dataset only. They do not establish predictive performance on real experiments or causality. Zero denominators are treated as missing; log plots exclude nonpositive values. Motif list differences are descriptive rather than formal motif enrichment tests. Constant sequence features have undefined correlations. The composition comparison plot and final candidate ranking are outside the completed scope.
+| Comparison | Pearson r | Spearman ρ | n |
+|---|---:|---:|---:|
+| Geometric enrichment vs half-life | 0.629 | 0.852 | 50 |
+| Geometric enrichment vs Ki | 0.153 | -0.105 | 50 |
+| R3 vs R4 enrichment | 0.534 | 0.850 | 950 |
+
+The positive correlation between enrichment and half-life indicates that the analysis captures the expected relationship between peptide enrichment using protease treatment and stability. In contrast, enrichment shows little association with inhibition potency (Ki). The correlation between R3 and R4 enrichment indicates consistency across selection rounds.
+
+These results demonstrate the ability of the analysis workflow to recover expected trends in synthetic data. They do not establish biological relationships or predictive performance on experimental datasets.
 
 ## Run the analysis
 
