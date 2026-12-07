@@ -1,6 +1,8 @@
 # Phage display NGS analysis
 
-A Python workflow for analyzing peptide enrichment across phage display selection rounds and relating enrichment to biochemical measurements. This portfolio project uses **synthetic training data**, not unpublished or experimentally measured results. This project was developed to extend my experimental experience in phage display and protein engineering into computational analysis of NGS data using Python.
+A Python workflow for analyzing peptide enrichment across phage display selection rounds and relating enrichment to biochemical measurements. This portfolio project uses synthetic training data, not unpublished or experimentally measured results.
+
+This project was developed to extend my experimental experience in phage display and protein engineering into computational analysis of NGS data. I learned Python and its scientific libraries and wrote the analysis code myself, with assistance in debugging and final code refinement.
 
 ## Objective
 
@@ -14,8 +16,6 @@ Evaluate whether enrichment under a simulated protease challenge is associated w
 - Extract sequence composition, cysteine positions, contiguous motifs and approximate net charge.
 - Aggregate biochemical replicates and merge with sequence-level enrichment data.
 - Visualize enrichment and calculate Pearson and Spearman correlations using paired complete measurements.
-
-## Results
 
 ## Results (synthetic data)
 
