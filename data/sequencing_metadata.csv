@@ -1,0 +1,7 @@
+Sample,Total_reads
+R1,1000000
+R2,1200000
+R3_control,900000
+R3_challenge,800000
+R4_control,1400000
+R4_challenge,1100000
